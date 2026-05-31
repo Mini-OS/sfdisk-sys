@@ -1,8 +1,8 @@
 [package]
 name = "sfdisk-sys"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 
 [dependencies]
 libc = "0.2"
-libfdisk-sys = { path = "../libfdisk-sys" }
+libfdisk-sys = { git = "https://github.com/mametoff/libfdisk-sys.git" }
